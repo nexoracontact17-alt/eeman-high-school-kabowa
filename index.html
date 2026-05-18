@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Eeman High School</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script>
+ tailwind.config = {
+  theme: {
+   extend: {
+    colors: {
+      brandPurple: '#4B1D68',
+      brandGold: '#F5A623',
+      darkBg:'#0f172a'
+    },
+    boxShadow:{
+      premium:'0 25px 60px rgba(0,0,0,0.15)'
+    }
+   }
+  }
+ }
+</script>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Manrope',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8fafc;
+overflow-x:hidden;
+}
+
+.hero-bg{
+background:
+linear-gradient(rgba(10,10,20,0.75),rgba(10,10,20,0.75)),
+url('https://i.ibb.co/TMHbFz7X/images-3.jpg');
+background-size:cover;
+background-position:center;
+}
+
+.glass{
+backdrop-filter:blur(18px);
+background:rgba(255,255,255,0.08);
+border:1px solid rgba(255,255,255,0.12);
+}
+
+.card-hover{
+transition:0.5s ease;
+}
+
+.card-hover:hover{
+transform:translateY(-10px);
+box-shadow:0 30px 60px rgba(0,0,0,0.12);
+}
+</style>
+</head>
+
+<body>
+
+<nav class="fixed top-5 left-1/2 -translate-x-1/2 w-[95%] max-w-7xl z-50 glass rounded-2xl">
+<div class="h-20 flex items-center justify-between px-6">
+
+<div class="flex items-center gap-3">
+<img src="https://i.ibb.co/gFTndDxh/channels4-profile.jpg" class="w-12 h-12 rounded-full border-2 border-brandGold object-cover">
+<div>
+<h1 class="font-black text-white text-xl leading-none">EEMAN</h1>
+<p class="text-xs tracking-[0.3em] uppercase text-gray-200">High School</p>
+</div>
+</div>
+
+<div class="hidden lg:flex items-center gap-8 text-white font-semibold">
+<a href="#about" class="hover:text-brandGold transition">About</a>
+<a href="#academics" class="hover:text-brandGold transition">Academics</a>
+<a href="#facilities" class="hover:text-brandGold transition">Facilities</a>
+<a href="#gallery" class="hover:text-brandGold transition">Gallery</a>
+<a href="#contact" class="hover:text-brandGold transition">Contact</a>
+</div>
+
+<a href="#contact" class="bg-brandGold text-black px-6 py-3 rounded-xl font-bold hover:scale-105 transition">
+Enroll Now
+</a>
+
+</div>
+</nav>
+
+<section class="hero-bg min-h-screen flex items-center relative overflow-hidden">
+
+<div class="absolute top-0 left-0 w-96 h-96 bg-brandPurple/40 blur-3xl rounded-full"></div>
+<div class="absolute bottom-0 right-0 w-96 h-96 bg-brandGold/20 blur-3xl rounded-full"></div>
+
+<div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center relative z-10 pt-28">
+
+<div>
+<span class="bg-brandGold/20 border border-brandGold/30 text-brandGold px-5 py-2 rounded-full text-xs tracking-[0.3em] uppercase font-black inline-block mb-7">
+Admissions Open 2026
+</span>
+
+<h1 class="text-5xl md:text-7xl font-black leading-[0.95] text-white mb-7">
+Creating A <span class="text-brandGold">Brighter</span> Tomorrow
+</h1>
+
+<p class="text-lg text-gray-200 leading-relaxed max-w-xl mb-10">
+Eeman High School delivers premium secondary education in Kampala through academic excellence, Islamic values, leadership development, and modern learning experiences.
+</p>
+
+<div class="flex flex-col sm:flex-row gap-5">
+<a href="#contact" class="bg-brandGold text-black px-8 py-4 rounded-2xl font-black text-center hover:scale-105 transition">
+Register Student
+</a>
+
+<a href="#academics" class="glass text-white px-8 py-4 rounded-2xl font-bold text-center hover:bg-white/20 transition">
+Explore Programs
+</a>
+</div>
+
+<div class="grid grid-cols-3 gap-5 mt-14">
+
+<div class="glass rounded-2xl p-5 text-center">
+<h2 class="text-3xl font-black text-brandGold">10+</h2>
+<p class="text-sm text-gray-200 mt-2">Years Excellence</p>
+</div>
+
+<div class="glass rounded-2xl p-5 text-center">
+<h2 class="text-3xl font-black text-brandGold">600+</h2>
+<p class="text-sm text-gray-200 mt-2">Students</p>
+</div>
+
+<div class="glass rounded-2xl p-5 text-center">
+<h2 class="text-3xl font-black text-brandGold">100%</h2>
+<p class="text-sm text-gray-200 mt-2">Commitment</p>
+</div>
+
+</div>
+</div>
+
+<div class="relative">
+
+<div class="absolute -inset-5 bg-brandGold/20 blur-3xl rounded-[3rem]"></div>
+
+<img src="https://i.ibb.co/WvrBQQGW/maxresdefault.jpg" class="relative rounded-[2.5rem] h-[650px] w-full object-cover shadow-premium border border-white/10">
+
+<div class="absolute -bottom-8 -left-8 bg-white rounded-3xl p-6 shadow-premium max-w-xs">
+<div class="flex items-center gap-4 mb-3">
+<div class="w-14 h-14 rounded-2xl bg-brandPurple text-white flex items-center justify-center text-xl">
+<i class="fa-solid fa-book-open"></i>
+</div>
+<div>
+<h3 class="font-black text-gray-900">Dual Curriculum</h3>
+<p class="text-sm text-gray-500">Academic + Theology</p>
+</div>
+</div>
+<p class="text-sm text-gray-600 leading-relaxed">
+Balanced education preparing students for both dunya and akhirah.
+</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="about" class="py-28 bg-white">
+<div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+
+<div>
+<img src="https://i.ibb.co/VpzycvQQ/hqdefault.jpg" class="rounded-[2rem] shadow-premium h-[550px] object-cover w-full">
+</div>
+
+<div>
+<span class="text-brandPurple uppercase tracking-[0.3em] font-black text-xs">About Our School</span>
+
+<h2 class="text-5xl font-black text-gray-900 leading-tight mt-5 mb-7">
+Empowering Future Leaders Through Knowledge
+</h2>
+
+<p class="text-gray-600 text-lg leading-relaxed mb-8">
+Our mission is to create disciplined, knowledgeable, and confident students through high quality academic programs and Islamic values.
+</p>
+
+<div class="grid sm:grid-cols-2 gap-6">
+
+<div class="bg-gray-50 p-6 rounded-3xl border border-gray-100 card-hover">
+<div class="w-14 h-14 rounded-2xl bg-brandPurple/10 text-brandPurple flex items-center justify-center text-xl mb-5">
+<i class="fa-solid fa-graduation-cap"></i>
+</div>
+<h3 class="font-black text-xl mb-3">Academic Excellence</h3>
+<p class="text-gray-600 text-sm leading-relaxed">
+Strong O-Level and A-Level preparation programs.
+</p>
+</div>
+
+<div class="bg-gray-50 p-6 rounded-3xl border border-gray-100 card-hover">
+<div class="w-14 h-14 rounded-2xl bg-brandGold/10 text-brandGold flex items-center justify-center text-xl mb-5">
+<i class="fa-solid fa-book-quran"></i>
+</div>
+<h3 class="font-black text-xl mb-3">Islamic Studies</h3>
+<p class="text-gray-600 text-sm leading-relaxed">
+Advanced Quran, Arabic, and theological studies.
+</p>
+</div>
+
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="academics" class="py-28 bg-gray-100">
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="text-center mb-20">
+<span class="text-brandPurple uppercase tracking-[0.3em] font-black text-xs">Programs</span>
+<h2 class="text-5xl font-black text-gray-900 mt-5">Academic Departments</h2>
+</div>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="bg-white rounded-[2rem] p-8 shadow-lg border border-gray-100 card-hover">
+<div class="w-16 h-16 rounded-2xl bg-brandPurple text-white flex items-center justify-center text-2xl mb-6">
+<i class="fa-solid fa-flask"></i>
+</div>
+<h3 class="text-2xl font-black mb-4">Science</h3>
+<p class="text-gray-600 leading-relaxed">
+Modern science education with practical laboratory sessions.
+</p>
+</div>
+
+<div class="bg-white rounded-[2rem] p-8 shadow-lg border border-gray-100 card-hover">
+<div class="w-16 h-16 rounded-2xl bg-brandGold text-black flex items-center justify-center text-2xl mb-6">
+<i class="fa-solid fa-laptop-code"></i>
+</div>
+<h3 class="text-2xl font-black mb-4">Technology</h3>
+<p class="text-gray-600 leading-relaxed">
+Digital learning experiences and modern ICT training.
+</p>
+</div>
+
+<div class="bg-white rounded-[2rem] p-8 shadow-lg border border-gray-100 card-hover">
+<div class="w-16 h-16 rounded-2xl bg-emerald-500 text-white flex items-center justify-center text-2xl mb-6">
+<i class="fa-solid fa-language"></i>
+</div>
+<h3 class="text-2xl font-black mb-4">Languages</h3>
+<p class="text-gray-600 leading-relaxed">
+Arabic and English communication development programs.
+</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="facilities" class="py-28 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="text-center mb-20">
+<h2 class="text-5xl font-black text-gray-900">Campus Facilities</h2>
+<p class="text-gray-600 text-lg mt-5">Designed to support learning, discipline, and student growth.</p>
+</div>
+
+<div class="grid lg:grid-cols-4 md:grid-cols-2 gap-8">
+
+<div class="rounded-[2rem] overflow-hidden bg-gray-50 border border-gray-100 card-hover">
+<img src="https://i.ibb.co/Zp8093TD/download-1.jpg" class="h-64 w-full object-cover">
+<div class="p-6">
+<h3 class="font-black text-xl mb-3">Modern Classrooms</h3>
+<p class="text-sm text-gray-600">Comfortable and focused learning spaces.</p>
+</div>
+</div>
+
+<div class="rounded-[2rem] overflow-hidden bg-gray-50 border border-gray-100 card-hover">
+<img src="https://i.ibb.co/TMGnbRDZ/images-2.jpg" class="h-64 w-full object-cover">
+<div class="p-6">
+<h3 class="font-black text-xl mb-3">School Campus</h3>
+<p class="text-sm text-gray-600">Clean and organized environment for students.</p>
+</div>
+</div>
+
+<div class="rounded-[2rem] overflow-hidden bg-gray-50 border border-gray-100 card-hover">
+<img src="https://i.ibb.co/MyWcR5dz/images.jpg" class="h-64 w-full object-cover">
+<div class="p-6">
+<h3 class="font-black text-xl mb-3">Community Programs</h3>
+<p class="text-sm text-gray-600">Student development and outreach activities.</p>
+</div>
+</div>
+
+<div class="rounded-[2rem] overflow-hidden bg-gray-50 border border-gray-100 card-hover">
+<img src="https://i.ibb.co/TMHbFz7X/images-3.jpg" class="h-64 w-full object-cover">
+<div class="p-6">
+<h3 class="font-black text-xl mb-3">Sports Activities</h3>
+<p class="text-sm text-gray-600">Athletics and teamwork development programs.</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="contact" class="py-28 bg-brandPurple text-white relative overflow-hidden">
+
+<div class="absolute top-0 right-0 w-[500px] h-[500px] bg-brandGold/20 blur-3xl rounded-full"></div>
+
+<div class="max-w-5xl mx-auto px-6 relative z-10">
+
+<div class="text-center mb-16">
+<h2 class="text-5xl font-black mb-6">Start Registration Today</h2>
+<p class="text-purple-100 text-lg max-w-2xl mx-auto">
+Join a school focused on academic excellence, Islamic values, and future leadership.
+</p>
+</div>
+
+<form class="bg-white text-gray-900 rounded-[2rem] p-10 shadow-premium grid md:grid-cols-2 gap-6">
+
+<input type="text" placeholder="Student Full Name" class="bg-gray-100 rounded-2xl px-5 py-4 outline-none focus:ring-2 focus:ring-brandPurple">
+
+<input type="tel" placeholder="Parent Phone Number" class="bg-gray-100 rounded-2xl px-5 py-4 outline-none focus:ring-2 focus:ring-brandPurple">
+
+<select class="bg-gray-100 rounded-2xl px-5 py-4 outline-none focus:ring-2 focus:ring-brandPurple">
+<option>Select Class Level</option>
+<option>O-Level</option>
+<option>A-Level</option>
+<option>Theology Program</option>
+</select>
+
+<input type="email" placeholder="Email Address" class="bg-gray-100 rounded-2xl px-5 py-4 outline-none focus:ring-2 focus:ring-brandPurple">
+
+<button class="md:col-span-2 bg-brandGold text-black py-5 rounded-2xl font-black text-lg hover:scale-[1.02] transition">
+Submit Admission Request
+</button>
+
+</form>
+
+<div class="grid md:grid-cols-3 gap-8 mt-16">
+
+<div>
+<h3 class="uppercase tracking-[0.3em] text-brandGold text-xs font-black mb-5">Campus</h3>
+<p class="text-purple-100 leading-relaxed">
+Kabowa Dinia, Ndeeba,<br>
+Lubaga Urban Council, Kampala.
+</p>
+</div>
+
+<div>
+<h3 class="uppercase tracking-[0.3em] text-brandGold text-xs font-black mb-5">Admissions</h3>
+<div class="space-y-3 text-purple-100">
+<p>+256 784133493</p>
+<p>+256 702819113</p>
+<p>+256 740604773</p>
+</div>
+</div>
+
+<div>
+<h3 class="uppercase tracking-[0.3em] text-brandGold text-xs font-black mb-5">Social Media</h3>
+<div class="space-y-4 text-purple-100">
+<p>@eeman.high.school</p>
+<p>eemanhighschool2626</p>
+</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+</body>
+</html>
